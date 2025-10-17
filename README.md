@@ -31,7 +31,7 @@ A modern, responsive portfolio website built with Next.js 15, TypeScript, and Ta
 
 ```bash
 # Clone the repository
-git clone <your-repo-url>
+git clone https://github.com/N0repi/Software-Portfolio.git
 cd project-hub
 
 # Install dependencies
