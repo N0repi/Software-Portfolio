@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1256.35 1367.93">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-4 {
+        fill: url(#linear-gradient-4);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="0" y1="1137.58" x2="1256.35" y2="1137.58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00b466"/>
+      <stop offset="1" stop-color="#008166"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0" y1="913.19" x2="1256.35" y2="913.19" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#52ec6b"/>
+      <stop offset="1" stop-color="#00ad7b"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" y1="597.43" y2="597.43" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-4" x1="0" y1="372.31" x2="1256.35" y2="372.31" xlink:href="#linear-gradient-2"/>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <path class="cls-3" d="m1256.35,907.22v77.09c0,17.2-9.2,33.08-24.11,41.64l-577.87,332.72c-21.78,12.5-48.6,12.34-70.22-.43L23.62,1024.63C9,1016,.02,1000.28.02,983.3L0,908.57l590.7,369.4c18.74,11.02,41.97,11.09,60.77.17l604.87-370.92Z"/>
+      <path class="cls-1" d="m1239.84,936.54l-588.22,341.51c-18.9,10.97-42.24,10.91-61.08-.17L93.78,985.74l-77.43-45.55c-21.9-12.88-21.76-44.61.26-57.29l580.64-334.37c19.34-11.14,43.13-11.19,62.51-.13l579.87,330.68c22.2,12.66,22.33,44.63.22,57.46Z"/>
+      <path class="cls-2" d="m1256.35,367.07v77.09c0,17.2-9.2,33.08-24.11,41.64l-577.87,332.72c-21.78,12.5-48.6,12.34-70.22-.43L23.62,484.48C9,475.85.02,460.13.02,443.15L0,368.42l590.7,369.4c18.74,11.02,41.97,11.09,60.77.17l604.87-370.92Z"/>
+      <path class="cls-4" d="m1239.84,396.39l-583.54,338.79c-21.79,12.65-48.7,12.57-70.41-.2L93.78,445.6l-77.43-45.55c-21.9-12.88-21.76-44.61.26-57.29L597.24,8.39c19.34-11.14,43.13-11.19,62.51-.13l579.87,330.68c22.2,12.66,22.33,44.63.22,57.46Z"/>
+    </g>
+  </g>
+</svg>
