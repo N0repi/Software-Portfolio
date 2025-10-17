@@ -16,9 +16,10 @@ export default function About() {
 
           <div className="space-y-6">
             <p className="text-lg text-foreground/80">
-              I'm a passionate Full Stack Engineer with a focus on Web3 and AI
-              technologies. I love building blockchain applications and working
-              with cutting-edge AI models to create innovative solutions.
+              I&apos;m a passionate Full Stack Engineer with a focus on Web3 and
+              AI technologies. I love building blockchain applications and
+              working with cutting-edge AI models to create innovative
+              solutions.
             </p>
 
             <p className="text-lg text-foreground/80">

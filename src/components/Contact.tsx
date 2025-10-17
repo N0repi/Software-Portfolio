@@ -56,7 +56,7 @@ export default function Contact() {
             "Oops! Something went wrong. Please try again or email me directly at sonatasquid@proton.me",
         });
       }
-    } catch (error) {
+    } catch {
       setSubmitStatus({
         type: "error",
         message:
