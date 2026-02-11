@@ -11,7 +11,14 @@ const projects = [
     role: "Full Stack Engineer",
     description:
       "Built and maintained Zoho CRM integration for IVF donor workflows; developed a Vite web app that mirrors and extends Zoho data with Supabase sync, webhooks, multi-tenant architecture, and advanced search (Fuse.js) with tenant isolation.",
-    tech: ["Vite", "Zoho CRM", "Supabase", "Fuse.js", "OAuth 2.0"],
+    tech: [
+      "Vite",
+      "Zoho CRM",
+      "Supabase",
+      "Fuse.js",
+      "OAuth 2.0",
+      "Networked Cluster/mirroring",
+    ],
     category: ["fullstack"],
     image: images.stepsIcon,
     link: "https://infertilityportal.com/",
