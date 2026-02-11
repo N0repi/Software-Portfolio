@@ -103,6 +103,18 @@ export default function Skills() {
               "CI/CD",
               "VoIP",
               "Networking",
+              "Vite",
+              "Zoho CRM",
+              "Supabase",
+              "Network mirroring",
+              "Fuse.js",
+              "OAuth 2.0",
+              "Webhooks",
+              "Multi-tenant architecture",
+              "Tenant isolation",
+              "Tenant credentials",
+              "Tenant favorites",
+              "Tenant portal visibility flags",
             ].map((tech) => (
               <span
                 key={tech}
