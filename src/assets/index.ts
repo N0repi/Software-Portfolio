@@ -9,6 +9,7 @@ import wispiIcon from "./wispiIcon.svg";
 import humbleDonationsIcon from "./humbleDonationsIcon.png";
 import mirrorMiiIcon from "./mirrorMiiIcon.jpeg";
 import uniswapIcon from "./uniswapIcon.png";
+import stepsIcon from "./STEPS.png";
 
 const images = {
   githubIcon,
@@ -19,6 +20,7 @@ const images = {
   humbleDonationsIcon,
   mirrorMiiIcon,
   uniswapIcon,
+  stepsIcon,
 };
 
 export default images;

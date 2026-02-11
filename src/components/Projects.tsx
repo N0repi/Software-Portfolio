@@ -7,6 +7,24 @@ import images from "@/assets";
 const projects = [
   {
     id: 1,
+    title: "Infertility Portal",
+    role: "Full Stack Engineer",
+    description:
+      "Built and maintained Zoho CRM integration for IVF donor workflows; developed a Vite web app that mirrors and extends Zoho data with Supabase sync, webhooks, multi-tenant architecture, and advanced search (Fuse.js) with tenant isolation.",
+    tech: ["Vite", "Zoho CRM", "Supabase", "Fuse.js", "OAuth 2.0"],
+    category: ["fullstack"],
+    image: images.stepsIcon,
+    link: "https://infertilityportal.com/",
+    highlights: [
+      "Built and maintained a Zoho CRM integration supporting IVF egg donor and intake workflows, including REST API development, OAuth 2.0 token management, and robust search, filter, and record creation features for donor profiles.",
+      "Developed web app that mirrors Zoho data, allowing further data manipulation and expanding the CRM's capabilities. The web app uses a wrapper in an iframe to smoothly integrate into clients' PHP websites.",
+      "Implemented a Zoho-to-Supabase sync via webhooks to create/update/delete events and field mapping, handling multi-org tenant credentials and viewable-on-web logic.",
+      "Built web application which enables advanced search (Fuse.js), status/category filters, CRUD with tenant isolation.",
+      "Designed multi-tenant architecture: tenant isolation via Zoho Owner/org ID, RLS policies, and SQL migrations for tenant credentials, favorites, and portal visibility flags.",
+    ],
+  },
+  {
+    id: 2,
     title: "wispi",
     role: "Founder & Full Stack Engineer",
     description:
@@ -33,7 +51,7 @@ const projects = [
     ],
   },
   {
-    id: 2,
+    id: 3,
     title: "Humble Donations",
     role: "Full Stack Engineer",
     description:
@@ -50,7 +68,7 @@ const projects = [
     ],
   },
   {
-    id: 3,
+    id: 4,
     title: "Mirror Mii",
     role: "AI Engineer",
     description:
@@ -67,7 +85,7 @@ const projects = [
   },
 
   {
-    id: 4,
+    id: 5,
     title: "Uniswap V3 Deployment on Sonic",
     role: "Blockchain Infrastructure Engineer",
     description:
@@ -84,7 +102,7 @@ const projects = [
     ],
   },
   {
-    id: 5,
+    id: 6,
     title: "Blockchain Payment Processors",
     role: "Smart Contract Developer",
     description:
@@ -100,7 +118,7 @@ const projects = [
     ],
   },
   {
-    id: 6,
+    id: 7,
     title: "AI Model Training Pipeline",
     role: "AI/ML Engineer",
     description:
@@ -117,7 +135,7 @@ const projects = [
     ],
   },
   {
-    id: 7,
+    id: 8,
     title: "Law Firm IT Infrastructure",
     role: "IT Manager at Yoka & Smith, LLP",
     description:
@@ -135,7 +153,7 @@ const projects = [
   },
 ];
 
-const categories = ["all", "web3", "AI", "infrastructure"];
+const categories = ["all", "fullstack", "web3", "AI", "infrastructure"];
 
 export default function Projects() {
   const [activeCategory, setActiveCategory] = useState("all");
