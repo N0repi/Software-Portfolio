@@ -31,36 +31,38 @@ export default function Contact() {
     setIsSubmitting(true);
     setSubmitStatus({ type: null, message: "" });
 
-    try {
-      const response = await fetch("/api/contact", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify(formData),
+    const accessKey =
+      process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY || "YOUR_ACCESS_KEY_HERE";
+
+    const response = await fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Accept: "application/json",
+      },
+      body: JSON.stringify({
+        access_key: accessKey,
+        name: formData.name,
+        email: formData.email,
+        subject: formData.subject,
+        message: formData.message,
+        from_name: "Portfolio Contact Form",
+      }),
+    });
+
+    const result = await response.json();
+
+    if (result.success) {
+      setSubmitStatus({
+        type: "success",
+        message: "Thank you for your message! I'll get back to you soon.",
       });
-
-      const result = await response.json();
-
-      if (result.success) {
-        setSubmitStatus({
-          type: "success",
-          message: "Thank you for your message! I'll get back to you soon.",
-        });
-        setFormData({ name: "", email: "", subject: "", message: "" });
-      } else {
-        setSubmitStatus({
-          type: "error",
-          message:
-            result.message ||
-            "Oops! Something went wrong. Please try again or email me directly at sonatasquid@proton.me",
-        });
-      }
-    } catch {
+      setFormData({ name: "", email: "", subject: "", message: "" });
+    } else {
       setSubmitStatus({
         type: "error",
         message:
-          "Failed to send message. Please email me directly at sonatasquid@proton.me",
+          "Oops! Something went wrong. Please try again or email me directly.",
       });
     }
 
