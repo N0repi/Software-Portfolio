@@ -10,6 +10,7 @@ import humbleDonationsIcon from "./humbleDonationsIcon.png";
 import mirrorMiiIcon from "./mirrorMiiIcon.jpeg";
 import uniswapIcon from "./uniswapIcon.png";
 import stepsIcon from "./STEPS.png";
+import dajiIcon from "./dajiIcon.png";
 
 const images = {
   githubIcon,
@@ -21,6 +22,7 @@ const images = {
   mirrorMiiIcon,
   uniswapIcon,
   stepsIcon,
+  dajiIcon,
 };
 
 export default images;

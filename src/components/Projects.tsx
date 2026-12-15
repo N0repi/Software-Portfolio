@@ -6,6 +6,31 @@ import images from "@/assets";
 
 const projects = [
   {
+    id: 9,
+    title: "Daji Mobile Detailing",
+    role: "Chief Technology Officer (CTO)",
+    description:
+      "Leading technology strategy for a mobile car detailing company: the company website, CI/CD pipelines, VoIP operations, booking systems, payment infrastructure, and marketing analytics.",
+    tech: [
+      "CI/CD",
+      "VoIP",
+      "Acuity Scheduling",
+      "Google Ads",
+      "Payment Processing",
+      "CRM",
+    ],
+    category: ["fullstack", "infrastructure"],
+    image: images.dajiIcon,
+    link: "https://www.dajimobiledetailing.com/",
+    highlights: [
+      "Manage development of the car detailing website, CI/CD pipelines, VoIP operations, and Acuity booking system.",
+      "Full stack developed a partner program for Cushman & Wakefield offering discounted car washes, coating, and detailing for partner employees.",
+      "Manage Google Ads and Search campaigns, and analytics.",
+      "Managing payment portal and dynamic pricing.",
+      "Building a from-scratch CRM.",
+    ],
+  },
+  {
     id: 1,
     title: "Infertility Portal",
     role: "Full Stack Engineer",

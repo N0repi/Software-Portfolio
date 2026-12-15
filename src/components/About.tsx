@@ -50,7 +50,7 @@ export default function About() {
             </div>
 
             <a
-              href="/Smith_Cavan_Resume.pdf"
+              href="/Cavan_Smith_Resume.pdf"
               download="Cavan_Smith_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
