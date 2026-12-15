@@ -29,9 +29,11 @@ export default function Hero() {
           </p>
 
           <p className="text-lg text-foreground/60 mb-12 max-w-2xl mx-auto animate-fade-in-up animation-delay-300">
-            Full Stack Engineer with 5+ years delivering decentralized
-            applications, generative AI models, and scalable infrastructure.
-            Expert in React, Solidity, Docker, Web3, and AI model workflows.
+            I&apos;m a Full Stack Engineer who&apos;s passionate about
+            building decentralized apps, generative AI tools, and new
+            infrastructure. I have a proven record of working for startups
+            and large companies. I care just as much about the people I
+            build for as the code itself.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up animation-delay-400">

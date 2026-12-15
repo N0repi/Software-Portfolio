@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Cavan Smith | Full Stack Engineer & Web3 Developer",
   description:
-    "Full Stack Engineer with 5+ years delivering decentralized applications, generative AI models, and scalable infrastructure. Expert in React, Solidity, Docker, Web3, and AI/ML.",
+    "Full Stack Engineer who loves building decentralized apps, generative AI tools, and infrastructure that just works. Hands-on expertise in React, Solidity, Docker, Web3, and AI/ML.",
 };
 
 export default function RootLayout({
